@@ -55,6 +55,7 @@
     "LLM-Service",
     "MCP-Agent-Test-Bench",
     "RAG-Agent-Chat",
+    "RAG-Evaluation",
     "RAG-Eval-Bench",
     "RAG-Ingestion-Pipeline",
     "Traceable-Agent"

@@ -80,6 +80,7 @@ Projets/
 │   ├── MCP-Agent-Test-Bench                  <- git@github.com-perso:floSa/MCP-Agent-Test-Bench.git
 │   ├── RAG-Agent-Chat                        <- git@github.com-perso:floSa/RAG-Agent-Chat.git
 │   ├── RAG-Eval-Bench                        <- git@github.com-perso:floSa/RAG-Eval-Bench.git
+│   ├── RAG-Evaluation                        <- git@github.com-perso:floSa/RAG-Evaluation.git
 │   ├── RAG-Ingestion-Pipeline                <- git@github.com-perso:floSa/RAG-Ingestion-Pipeline.git
 │   └── Traceable-Agent                       <- git@github.com-perso:floSa/Traceable-Agent.git
 │
