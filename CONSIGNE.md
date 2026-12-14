@@ -28,6 +28,10 @@ Si `floSa` n'est pas sur la machine : `git clone git@github.com-perso:floSa/floS
    Absente ou ambiguë : demander le chemin, une seule fois.
 2. **Contrôler d'abord, avant toute modification.** `git pull --ff-only` sur floSa, puis
    `setup/statut.sh <racine>` (bash : WSL, Linux, macOS, SSH, ou Git Bash sous Windows).
+   Lancer aussi `setup/ecarts_github.sh <racine>` : il liste les dépôts du compte GitHub absents de
+   `projets.json` (`A INTEGRER`) ou l'inverse (`ABSENT DE GITHUB`). Un dépôt à intégrer se présente
+   avec une catégorie proposée et je tranche (ne rien ajouter au référentiel ni cloner sans mon
+   accord : certains dépôts sont volontairement absents de cette machine).
 3. **Régler le travail non poussé**, sans me demander (voir plus bas), puis **présenter les
    divergences** et attendre mes réponses. Rien d'autre ne se fait tant qu'une divergence est en
    attente.
@@ -39,6 +43,10 @@ Si `floSa` n'est pas sur la machine : `git clone git@github.com-perso:floSa/floS
    (`--verbose` pour le détail). Régler ce qu'il marque « À régler », puis le relancer.
 5. **Contrôler de nouveau**, puis présenter le rapport final. Le verdict vient du contrôle, jamais
    de mon impression : tant qu'un problème subsiste, ne pas écrire « tout est à jour ».
+   Garantie de poussée : au début (travail non poussé, étape 3) et à la fin, tout ce que la mise à
+   jour a modifié (`floSa` : `projets.json`, `ARBORESCENCE.txt`, consigne, scripts ; `Mes-Skills`) est
+   commité et poussé avant de rendre la main. Dernier contrôle : `git status` propre et `main`
+   identique à `origin/main` dans `floSa`.
 
 ## Commandes de contrôle (par dépôt, après `git fetch`, toutes les branches locales)
 
@@ -104,6 +112,11 @@ Avant toute fusion : sauvegarde de l'état local (`git bundle --all`) dans
 puis push.
 
 ### 2. Autre
+GitHub qui refuse brièvement les connexions pendant les pulls en parallèle (`Connection refused`)
+fait afficher de fausses « DIVERGENCE » par le script : refaire le pull à la main avec une connexion
+SSH partagée (`GIT_SSH_COMMAND="ssh -o ControlMaster=auto -o ControlPath=/tmp/stat-ssh-%C -o ControlPersist=60"`),
+relancer le script, et ne présenter que les divergences qui restent.
+
 Cas rares, une phrase d'explication : fichiers appartenant à root (créés par Docker : donner la
 commande `sudo` exacte, ne pas contourner), GitHub injoignable (une connexion SSH partagée, deux
 essais), remote cassé (le corriger vers le bon nom si `git ls-remote` le confirme), clone qui échoue

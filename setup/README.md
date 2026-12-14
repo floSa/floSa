@@ -12,6 +12,8 @@ Ce dossier contient les fichiers de référence et les scripts permettant de rec
 - **`update_arborescence.py`** : Script Python qui lit `projets.json` et régénère automatiquement `ARBORESCENCE.txt` avec un arbre ASCII propre, les connecteurs (`├──`, `└──`) et les liens SSH alignés.
 - **`ARBORESCENCE.txt`** : Référentiel textuel généré automatiquement. Jamais modifié à la main.
 - **`setup_arborescence.sh`** : Script Bash pour Linux, WSL ou macOS. Lit dynamiquement `projets.json`, régénère `ARBORESCENCE.txt`, gère la détection, la migration, la réparation des `.venv`, le `git pull` parallèle et le clonage si manquant.
+- **`statut.sh`** : contrôle en lecture seule, projet par projet, de l'état par rapport à GitHub.
+- **`ecarts_github.sh`** : lecture seule, compare les dépôts du compte GitHub `floSa` à `projets.json` (dépôts à intégrer, ou absents de GitHub).
 - **`setup_arborescence.ps1`** : Script PowerShell pour Windows avec détection native de `projets.json`, régénération automatique de l'arborescence, migration et synchronisation.
 
 ---
