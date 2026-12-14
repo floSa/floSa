@@ -90,7 +90,8 @@ Projets/
 ├── Musique/
 │   ├── Bibliotheque-Musicale                 <- git@github.com-perso:floSa/Bibliotheque-Musicale.git
 │   ├── Classification-Genres-Musicaux        <- git@github.com-perso:floSa/Classification-Genres-Musicaux.git
-│   └── Karaokit                              <- git@github.com-perso:floSa/Karaokit.git
+│   ├── Karaokit                              <- git@github.com-perso:floSa/Karaokit.git
+│   └── Music-Pacer                           <- git@github.com-perso:floSa/Music-Pacer.git
 │
 ├── Productivite/
 │   ├── Aosis-Deck-Builder                    <- git@github.com-perso:floSa/Aosis-Deck-Builder.git
