@@ -29,7 +29,7 @@ Si `floSa` n'est pas sur la machine : `git clone git@github.com-perso:floSa/floS
 2. **Contrôler d'abord, avant toute modification.** `git pull --ff-only` sur floSa, puis
    `setup/statut.sh <racine>` (bash : WSL, Linux, macOS, SSH, ou Git Bash sous Windows).
    Lancer aussi `setup/ecarts_github.sh <racine>` : il liste les dépôts du compte GitHub absents de
-   `projets.json` (`A INTEGRER`) ou l'inverse (`ABSENT DE GITHUB`). Un dépôt à intégrer se présente
+   `projets.json` (`A INTEGRER`) ou l'inverse (`ABSENT DE GITHUB`) ; les dépôts volontairement laissés hors référentiel sont dans `setup/exclus.txt` et ne sont plus signalés. Un dépôt à intégrer se présente
    avec une catégorie proposée et je tranche (ne rien ajouter au référentiel ni cloner sans mon
    accord : certains dépôts sont volontairement absents de cette machine).
 3. **Régler le travail non poussé**, sans me demander (voir plus bas), puis **présenter les

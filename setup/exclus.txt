@@ -1,0 +1,7 @@
+# Dépôts du compte GitHub floSa volontairement absents du référentiel et de cette machine.
+# ecarts_github.sh ne les signale plus. Un nom par ligne.
+Feedbacks-Projet
+Feedbacks-Projet-Dev-Skill-V2
+Elivie
+Elivie-Finess
+Elivie-UC2-Automatisation-Relance

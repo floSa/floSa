@@ -13,9 +13,11 @@ GH="$(gh repo list floSa --limit 500 --json name,isPrivate,pushedAt -q '.[] | [.
 [ -n "$GH" ] || { echo "NON VERIFIE : liste GitHub vide ou injoignable"; exit 0; }
 REF="$("$PY" -c "import json,sys;print('\n'.join(n for v in json.load(open(sys.argv[1])).values() for n in v))" "$SCRIPT_DIR/projets.json" | tr -d '\r')"
 
+EXCLUS="$(grep -vE '^\s*(#|$)' "$SCRIPT_DIR/exclus.txt" 2>/dev/null | tr -d '\r')"
 n=0
 while IFS=$'\t' read -r nom vis date; do
     echo "$REF" | grep -qxF "$nom" && continue
+    echo "$EXCLUS" | grep -qxF "$nom" && continue
     loc="$(find "$ROOT" -maxdepth 4 -iname "$nom" -type d -not -path '*/node_modules/*' 2>/dev/null | head -1)"
     echo "A INTEGRER  $nom ($vis, $date, copie locale : ${loc:-aucune})"; n=$((n+1))
 done <<< "$GH"
