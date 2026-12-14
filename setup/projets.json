@@ -3,6 +3,7 @@
     "Atlas-Metiers-Roadmaps",
     "Cardmarket-Wantlist-Optimizer",
     "Genealogie-Partis-France",
+    "MD-HL",
     "Planning-Usine-CPSAT",
     "PowerVision-S1-Backup",
     "Reels-Instagram-Graph-MD",
@@ -81,8 +82,7 @@
     "Outil-Dictee-Audio",
     "Veille-Repo",
     "Mes-Skills",
-    "floSa",
-    "MD-HL"
+    "floSa"
   ],
   "Tutoriels": [
     "AnythingLLM-Test-Bench",
