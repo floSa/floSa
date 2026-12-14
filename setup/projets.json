@@ -93,5 +93,8 @@
     "OpenRouter-Handbook",
     "OpenWebUI-Test-Bench",
     "RAGFlow-Test-Bench"
+  ],
+  "Infra": [
+    "Homelab-MiniPC"
   ]
 }
