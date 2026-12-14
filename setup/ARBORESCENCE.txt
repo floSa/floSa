@@ -76,7 +76,8 @@ Projets/
 │   ├── Detection-Pneumonie-Radio             <- git@github.com-perso:floSa/Detection-Pneumonie-Radio.git
 │   ├── Images-Collection-Clean               <- git@github.com-perso:floSa/Images-Collection-Clean.git
 │   ├── Notebooks-Cheat-Sheet                 <- git@github.com-perso:floSa/Notebooks-Cheat-Sheet.git
-│   └── Sales-Ops-Planning-POC                <- git@github.com-perso:floSa/Sales-Ops-Planning-POC.git
+│   ├── Sales-Ops-Planning-POC                <- git@github.com-perso:floSa/Sales-Ops-Planning-POC.git
+│   └── prince                                <- git@github.com-perso:floSa/prince.git
 │
 ├── Projet-IA/
 │   ├── Agents-MCP-Orchestration              <- git@github.com-perso:floSa/Agents-MCP-Orchestration.git
