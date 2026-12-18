@@ -55,3 +55,4 @@ powershell -ExecutionPolicy Bypass -File setup\setup_arborescence.ps1 -TargetDir
 # Ou depuis le dossier parent :
 .\setup\setup_arborescence.ps1
 ```
+- **`dossiers_hors_referentiel.sh`** : lecture seule, repère les dossiers git du disque absents de `projets.json` (à intégrer au référentiel ou à ranger dans `_hors_git`, au choix de l'utilisateur).

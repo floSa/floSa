@@ -12,13 +12,26 @@
   ],
   "Jeu/Board-Games": [
     "7Wonders-BoardGame",
+    "Aqueduc-BoardGame",
+    "Avalanche-BoardGame",
+    "Berlingot-BoardGame",
+    "Braise-BoardGame",
+    "Curiosites-BoardGame",
     "Dracula-VS-Van-Helsing-BoardGame",
+    "Grenier-BoardGame",
     "Harmonies-BoardGame",
+    "Kermesse-BoardGame",
     "Labyrinthe-BoardGame",
+    "Lagon-BoardGame",
+    "Nenuphar-BoardGame",
+    "Remparts-BoardGame",
     "Sea-Salt-And-Paper-BoardGame",
+    "Serre-BoardGame",
     "Skyjo-BoardGame",
+    "Sous-Bois-BoardGame",
     "Timelinetwist-BoardGame",
-    "Toy-Battle-BoardGame"
+    "Toy-Battle-BoardGame",
+    "Trone-Brise-BoardGame"
   ],
   "Jeu/Courtisan": [
     "Courtisans-BoardGame",
@@ -64,7 +77,8 @@
     "RAG-Evaluation",
     "RAG-Eval-Bench",
     "RAG-Ingestion-Pipeline",
-    "Traceable-Agent"
+    "Traceable-Agent",
+    "extraction-documentaire"
   ],
   "Musique": [
     "Bibliotheque-Musicale",

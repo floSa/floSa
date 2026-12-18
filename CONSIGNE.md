@@ -32,6 +32,11 @@ Si `floSa` n'est pas sur la machine : `git clone git@github.com-perso:floSa/floS
    `projets.json` (`A INTEGRER`) ou l'inverse (`ABSENT DE GITHUB`) ; les dépôts volontairement laissés hors référentiel sont dans `setup/exclus.txt` et ne sont plus signalés. Un dépôt à intégrer se présente
    avec une catégorie proposée et je tranche (ne rien ajouter au référentiel ni cloner sans mon
    accord : certains dépôts sont volontairement absents de cette machine).
+   Lancer aussi `setup/dossiers_hors_referentiel.sh <racine>` : il repère les dossiers git présents sur
+   le disque (hors `_hors_git`) mais absents de `projets.json` (`A TRANCHER <chemin> (remote, branche,
+   poussé|NON POUSSE|modifs)`). Pour chacun, **demander une seule question** : l'intégrer au référentiel
+   (proposer la catégorie ; `projets.json`, arborescence, push) ou déplacer le dossier dans `_hors_git` ?
+   Un dossier `NON POUSSE` ou `modifs` : pousser d'abord (étape 3). Ne rien déplacer sans réponse.
 3. **Régler le travail non poussé**, sans me demander (voir plus bas), puis **présenter les
    divergences** et attendre mes réponses. Rien d'autre ne se fait tant qu'une divergence est en
    attente.

@@ -41,13 +41,26 @@ Projets/
 ├── Jeu/
 │   ├── Board-Games/
 │   │   ├── 7Wonders-BoardGame                <- git@github.com-perso:floSa/7Wonders-BoardGame.git
+│   │   ├── Aqueduc-BoardGame                 <- git@github.com-perso:floSa/Aqueduc-BoardGame.git
+│   │   ├── Avalanche-BoardGame               <- git@github.com-perso:floSa/Avalanche-BoardGame.git
+│   │   ├── Berlingot-BoardGame               <- git@github.com-perso:floSa/Berlingot-BoardGame.git
+│   │   ├── Braise-BoardGame                  <- git@github.com-perso:floSa/Braise-BoardGame.git
+│   │   ├── Curiosites-BoardGame              <- git@github.com-perso:floSa/Curiosites-BoardGame.git
 │   │   ├── Dracula-VS-Van-Helsing-BoardGame  <- git@github.com-perso:floSa/Dracula-VS-Van-Helsing-BoardGame.git
+│   │   ├── Grenier-BoardGame                 <- git@github.com-perso:floSa/Grenier-BoardGame.git
 │   │   ├── Harmonies-BoardGame               <- git@github.com-perso:floSa/Harmonies-BoardGame.git
+│   │   ├── Kermesse-BoardGame                <- git@github.com-perso:floSa/Kermesse-BoardGame.git
 │   │   ├── Labyrinthe-BoardGame              <- git@github.com-perso:floSa/Labyrinthe-BoardGame.git
+│   │   ├── Lagon-BoardGame                   <- git@github.com-perso:floSa/Lagon-BoardGame.git
+│   │   ├── Nenuphar-BoardGame                <- git@github.com-perso:floSa/Nenuphar-BoardGame.git
+│   │   ├── Remparts-BoardGame                <- git@github.com-perso:floSa/Remparts-BoardGame.git
 │   │   ├── Sea-Salt-And-Paper-BoardGame      <- git@github.com-perso:floSa/Sea-Salt-And-Paper-BoardGame.git
+│   │   ├── Serre-BoardGame                   <- git@github.com-perso:floSa/Serre-BoardGame.git
 │   │   ├── Skyjo-BoardGame                   <- git@github.com-perso:floSa/Skyjo-BoardGame.git
+│   │   ├── Sous-Bois-BoardGame               <- git@github.com-perso:floSa/Sous-Bois-BoardGame.git
 │   │   ├── Timelinetwist-BoardGame           <- git@github.com-perso:floSa/Timelinetwist-BoardGame.git
-│   │   └── Toy-Battle-BoardGame              <- git@github.com-perso:floSa/Toy-Battle-BoardGame.git
+│   │   ├── Toy-Battle-BoardGame              <- git@github.com-perso:floSa/Toy-Battle-BoardGame.git
+│   │   └── Trone-Brise-BoardGame             <- git@github.com-perso:floSa/Trone-Brise-BoardGame.git
 │   ├── Courtisan/
 │   │   ├── Courtisans-BoardGame              <- git@github.com-perso:floSa/Courtisans-BoardGame.git
 │   │   └── Courtisans-IA-Game                <- git@github.com-perso:floSa/Courtisans-IA-Game.git
@@ -88,7 +101,8 @@ Projets/
 │   ├── RAG-Eval-Bench                        <- git@github.com-perso:floSa/RAG-Eval-Bench.git
 │   ├── RAG-Evaluation                        <- git@github.com-perso:floSa/RAG-Evaluation.git
 │   ├── RAG-Ingestion-Pipeline                <- git@github.com-perso:floSa/RAG-Ingestion-Pipeline.git
-│   └── Traceable-Agent                       <- git@github.com-perso:floSa/Traceable-Agent.git
+│   ├── Traceable-Agent                       <- git@github.com-perso:floSa/Traceable-Agent.git
+│   └── extraction-documentaire               <- git@github.com-perso:floSa/extraction-documentaire.git
 │
 ├── Musique/
 │   ├── Bibliotheque-Musicale                 <- git@github.com-perso:floSa/Bibliotheque-Musicale.git
