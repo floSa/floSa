@@ -5,3 +5,5 @@ Feedbacks-Projet-Dev-Skill-V2
 Elivie
 Elivie-Finess
 Elivie-UC2-Automatisation-Relance
+Asset-Board-Game
+Icones-Dossiers
