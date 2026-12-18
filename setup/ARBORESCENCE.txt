@@ -40,27 +40,27 @@ Projets/
 │
 ├── Jeu/
 │   ├── Board-Games/
+│   │   ├── 6-Qui-Prend-BoardGame             <- git@github.com-perso:floSa/6-Qui-Prend-BoardGame.git
 │   │   ├── 7Wonders-BoardGame                <- git@github.com-perso:floSa/7Wonders-BoardGame.git
-│   │   ├── Aqueduc-BoardGame                 <- git@github.com-perso:floSa/Aqueduc-BoardGame.git
-│   │   ├── Avalanche-BoardGame               <- git@github.com-perso:floSa/Avalanche-BoardGame.git
-│   │   ├── Berlingot-BoardGame               <- git@github.com-perso:floSa/Berlingot-BoardGame.git
-│   │   ├── Braise-BoardGame                  <- git@github.com-perso:floSa/Braise-BoardGame.git
-│   │   ├── Curiosites-BoardGame              <- git@github.com-perso:floSa/Curiosites-BoardGame.git
+│   │   ├── Azul-BoardGame                    <- git@github.com-perso:floSa/Azul-BoardGame.git
+│   │   ├── Carcassonne-BoardGame             <- git@github.com-perso:floSa/Carcassonne-BoardGame.git
+│   │   ├── Collect-BoardGame                 <- git@github.com-perso:floSa/Collect-BoardGame.git
 │   │   ├── Dracula-VS-Van-Helsing-BoardGame  <- git@github.com-perso:floSa/Dracula-VS-Van-Helsing-BoardGame.git
-│   │   ├── Grenier-BoardGame                 <- git@github.com-perso:floSa/Grenier-BoardGame.git
+│   │   ├── Electrify-BoardGame               <- git@github.com-perso:floSa/Electrify-BoardGame.git
+│   │   ├── Foret-Mixte-BoardGame             <- git@github.com-perso:floSa/Foret-Mixte-BoardGame.git
+│   │   ├── Fugu-BoardGame                    <- git@github.com-perso:floSa/Fugu-BoardGame.git
 │   │   ├── Harmonies-BoardGame               <- git@github.com-perso:floSa/Harmonies-BoardGame.git
-│   │   ├── Kermesse-BoardGame                <- git@github.com-perso:floSa/Kermesse-BoardGame.git
+│   │   ├── Kelp-BoardGame                    <- git@github.com-perso:floSa/Kelp-BoardGame.git
 │   │   ├── Labyrinthe-BoardGame              <- git@github.com-perso:floSa/Labyrinthe-BoardGame.git
-│   │   ├── Lagon-BoardGame                   <- git@github.com-perso:floSa/Lagon-BoardGame.git
-│   │   ├── Nenuphar-BoardGame                <- git@github.com-perso:floSa/Nenuphar-BoardGame.git
-│   │   ├── Remparts-BoardGame                <- git@github.com-perso:floSa/Remparts-BoardGame.git
+│   │   ├── Pili-Pili-BoardGame               <- git@github.com-perso:floSa/Pili-Pili-BoardGame.git
+│   │   ├── Regicide-BoardGame                <- git@github.com-perso:floSa/Regicide-BoardGame.git
+│   │   ├── Schadenfreude-BoardGame           <- git@github.com-perso:floSa/Schadenfreude-BoardGame.git
 │   │   ├── Sea-Salt-And-Paper-BoardGame      <- git@github.com-perso:floSa/Sea-Salt-And-Paper-BoardGame.git
-│   │   ├── Serre-BoardGame                   <- git@github.com-perso:floSa/Serre-BoardGame.git
 │   │   ├── Skyjo-BoardGame                   <- git@github.com-perso:floSa/Skyjo-BoardGame.git
-│   │   ├── Sous-Bois-BoardGame               <- git@github.com-perso:floSa/Sous-Bois-BoardGame.git
+│   │   ├── Small-Islands-BoardGame           <- git@github.com-perso:floSa/Small-Islands-BoardGame.git
 │   │   ├── Timelinetwist-BoardGame           <- git@github.com-perso:floSa/Timelinetwist-BoardGame.git
 │   │   ├── Toy-Battle-BoardGame              <- git@github.com-perso:floSa/Toy-Battle-BoardGame.git
-│   │   └── Trone-Brise-BoardGame             <- git@github.com-perso:floSa/Trone-Brise-BoardGame.git
+│   │   └── Wingspan-BoardGame                <- git@github.com-perso:floSa/Wingspan-BoardGame.git
 │   ├── Courtisan/
 │   │   ├── Courtisans-BoardGame              <- git@github.com-perso:floSa/Courtisans-BoardGame.git
 │   │   └── Courtisans-IA-Game                <- git@github.com-perso:floSa/Courtisans-IA-Game.git
