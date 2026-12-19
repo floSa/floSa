@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Lecture seule : repère les dossiers git présents sur le disque (hors _hors_git) mais absents de projets.json.
+# (les worktrees git, où .git est un fichier, sont ignorés.)
 # Sortie : "A TRANCHER <chemin> (remote, branche, poussé|NON POUSSE|modifs)" ; les dépôts imbriqués dans un autre
 # dépôt (sources de tiers) sont ignorés. Rien n'est modifié : on demande à l'utilisateur d'intégrer au
 # référentiel (projets.json + catégorie) ou de déplacer le dossier dans _hors_git.
@@ -24,6 +25,6 @@ while IFS= read -r g; do
     [ -n "$(git -C "$d" status --porcelain -uno 2>/dev/null)" ] && etat="modifs"
     echo "A TRANCHER $r (${remote:-sans remote}, ${b:-?}, $etat)"
     n=$((n+1))
-done < <(find "$ROOT" -maxdepth 5 -name .git -not -path '*/_hors_git/*' -not -path '*/node_modules/*' -not -path '*/.venv/*' 2>/dev/null | sort)
+done < <(find "$ROOT" -maxdepth 5 -name .git -type d -not -path '*/_hors_git/*' -not -path '*/node_modules/*' -not -path '*/.venv/*' 2>/dev/null | sort)
 [ "$n" -eq 0 ] && echo "DISQUE = REFERENTIEL : aucun dossier git hors référentiel."
 exit 0
