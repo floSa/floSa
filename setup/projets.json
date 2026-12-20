@@ -10,6 +10,9 @@
     "Template-Services-Docker",
     "Test-Pre-Entretien-Technique"
   ],
+  "Jeu": [
+    "Board-Games-Ressources"
+  ],
   "Jeu/Board-Games": [
     "6-Qui-Prend-BoardGame",
     "7Wonders-BoardGame",

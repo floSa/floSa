@@ -63,6 +63,7 @@ Projets/
 │   │   ├── Timeline-BoardGame                <- git@github.com-perso:floSa/Timeline-BoardGame.git
 │   │   ├── Toy-Battle-BoardGame              <- git@github.com-perso:floSa/Toy-Battle-BoardGame.git
 │   │   └── Wingspan-BoardGame                <- git@github.com-perso:floSa/Wingspan-BoardGame.git
+│   ├── Board-Games-Ressources                <- git@github.com-perso:floSa/Board-Games-Ressources.git
 │   ├── Courtisan/
 │   │   ├── Courtisans-BoardGame              <- git@github.com-perso:floSa/Courtisans-BoardGame.git
 │   │   └── Courtisans-IA-Game                <- git@github.com-perso:floSa/Courtisans-IA-Game.git
