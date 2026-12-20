@@ -60,7 +60,7 @@ Projets/
 │   │   ├── Skyjo-BoardGame                   <- git@github.com-perso:floSa/Skyjo-BoardGame.git
 │   │   ├── Small-Islands-BoardGame           <- git@github.com-perso:floSa/Small-Islands-BoardGame.git
 │   │   ├── Taketime-BoardGame                <- git@github.com-perso:floSa/Taketime-BoardGame.git
-│   │   ├── Timelinetwist-BoardGame           <- git@github.com-perso:floSa/Timelinetwist-BoardGame.git
+│   │   ├── Timeline-BoardGame                <- git@github.com-perso:floSa/Timeline-BoardGame.git
 │   │   ├── Toy-Battle-BoardGame              <- git@github.com-perso:floSa/Toy-Battle-BoardGame.git
 │   │   └── Wingspan-BoardGame                <- git@github.com-perso:floSa/Wingspan-BoardGame.git
 │   ├── Courtisan/

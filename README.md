@@ -137,7 +137,7 @@ Je développe aussi des **jeux de société avec une IA intégrée**.
 **Urban-Rivals** (privé) — Adaptation jouable hors-ligne, avec un scraper haute définition des cartes et un pipeline NoSQL.
 `React 19` · `Python` · `NoSQL`
 
-**Harmonies** (Lumibois) et **Timelinetwist** (Fil des Âges) (privé) — Deux créations originales.
+**Harmonies** (Lumibois) et **Timeline** (Fil des Âges) (privé) — Deux créations originales.
 `React 19` · `TypeScript` · `Vite`
 
 **[Crossy-Road-AI-Game](https://github.com/floSa/Crossy-Road-AI-Game)** — Robots et IA apprenantes.
