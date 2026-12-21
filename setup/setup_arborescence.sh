@@ -458,51 +458,63 @@ done
 
 # --- 7. Skills et plugins : installation / mise à jour ---
 # Source des skills : Productivite/Mes-Skills (install.sh) + skills de projet de
-# Productivite/Dev-Brain/.claude/skills. Cibles : ~/.claude/skills (liens vers les
-# dépôts : un git pull met tout à jour) et les plugins i-have-adhd / ponytail.
+# Productivite/Dev-Brain/.claude/skills. Cibles : chaque harnais présent sur la
+# machine (Claude Code, Antigravity, OpenCode : `install.sh --presents`), pour que
+# « mets à jour mes projets » marche quel que soit le harnais utilisé.
+# Claude Code reçoit des liens (un git pull met tout à jour), les autres des copies,
+# rafraîchies à chaque passage. Plugins : complets dans Claude Code, leurs skills
+# copiés vers Antigravity (sauf si `agy` les installe) et OpenCode.
 # BMAD n'est pas ici : il s'installe projet par projet (voir la fin du script).
 if [ "$NO_SKILLS" -eq 0 ]; then
     echo -e "\n--- Skills et plugins ---"
     SK_REPO="$BASE_DIR/Productivite/Mes-Skills"
-    SK_TARGET="${CLAUDE_SKILLS_DIR:-$HOME/.claude/skills}"
     if [ -f "$SK_REPO/install.sh" ]; then
-        # --force : remplace une ancienne copie par le lien vers le dépôt (la source
+        # --force : remplace une ancienne copie par la version du dépôt (la source
         # de vérité). Seuls les skills du dépôt sont touchés, pas les autres dossiers.
         # Sauvegarde avant remplacement : une copie locale modifiée n'est jamais perdue.
         BAK="$BASE_DIR/_hors_git/sauvegarde-skills_$(date +%Y%m%d-%H%M%S)"
-        save_if_differs() {
-            local dst="$SK_TARGET/$2"
+        save_if_differs() { # source nom cible harnais
+            local dst="$3/$2"
             { [ -d "$dst" ] && [ ! -L "$dst" ]; } || return 0
             diff -rq -x __pycache__ "$1" "$dst" >/dev/null 2>&1 && return 0
-            mkdir -p "$BAK" && cp -a "$dst" "$BAK/$2" && echo "  sauvegarde : $2 -> $BAK"
+            mkdir -p "$BAK/$4" && cp -a "$dst" "$BAK/$4/$2" && echo "  sauvegarde : $4/$2 -> $BAK"
         }
-        for d in "$SK_REPO"/skills/perso/*/ "$SK_REPO"/skills/externes/*/; do
-            [ -f "${d}SKILL.md" ] && save_if_differs "${d%/}" "$(basename "$d")"
-        done
-        bash "$SK_REPO/install.sh" --force 2>&1 | sed 's/^/  /'
         DB_SK="$BASE_DIR/Productivite/Dev-Brain/.claude/skills"
-        if [ -d "$DB_SK" ]; then
-            for d in "$DB_SK"/*/; do
-                [ -f "${d}SKILL.md" ] || continue
-                n="$(basename "$d")"
-                save_if_differs "${d%/}" "$n"
-                rm -rf "${SK_TARGET:?}/$n"
-                ln -s "${d%/}" "$SK_TARGET/$n" && echo "  ✓ $n (Dev-Brain)"
+        CIBLES="$(bash "$SK_REPO/install.sh" --presents)"
+        [ -n "${CLAUDE_SKILLS_DIR:-}" ] && CIBLES="$(echo "$CIBLES" | sed "s|^claude [^ ]*|claude $CLAUDE_SKILLS_DIR|")"
+        while read -r harnais cible mode; do
+            [ -n "$harnais" ] || continue
+            echo "  == $harnais ($cible)"
+            for d in "$SK_REPO"/skills/perso/*/ "$SK_REPO"/skills/externes/*/ "$DB_SK"/*/; do
+                [ -f "${d}SKILL.md" ] && save_if_differs "${d%/}" "$(basename "$d")" "$cible" "$harnais"
             done
-        fi
+            bash "$SK_REPO/install.sh" --target "$cible" --mode "$mode" --force 2>&1 | grep -v -e "^✓" -e "^Mode copie" | sed '/^$/d; s/^/  /'
+            if [ -d "$DB_SK" ]; then
+                for d in "$DB_SK"/*/; do
+                    [ -f "${d}SKILL.md" ] || continue
+                    n="$(basename "$d")"
+                    rm -rf "${cible:?}/$n"
+                    if [ "$mode" = symlink ]; then ln -s "${d%/}" "$cible/$n"; else cp -r "${d%/}" "$cible/$n"; fi
+                done
+                echo "  + skills Dev-Brain ($(ls -d "$DB_SK"/*/ | wc -l))"
+            fi
+        done <<< "$CIBLES"
         OUT="$SK_REPO/outils-externes/install-outils.sh"
-        if [ -f "$OUT" ] && command -v claude >/dev/null 2>&1; then
+        if [ -f "$OUT" ]; then
             plug="$(bash "$OUT" --status 2>&1)"
-            echo "$plug" | sed 's/^/  /'
-            if echo "$plug" | grep -Eq '(i-have-adhd|ponytail) +Claude Code +absent'; then
-                echo "  -> plugin(s) absent(s) : installation"
+            if command -v claude >/dev/null 2>&1 && echo "$plug" | grep -Eq '(i-have-adhd|ponytail) +Claude Code +absent'; then
+                echo "  -> plugin(s) absent(s) de Claude Code : installation"
                 bash "$OUT" --install claude 2>&1 | sed 's/^/  /'
             fi
-        else
-            echo "  (commande 'claude' introuvable : plugins non vérifiés)"
+            # sans `claude` dans le PATH (Git Bash sous Windows), la copie vers les autres harnais
+            # se fait quand même, depuis les plugins déjà installés dans Claude Code
+            if command -v agy >/dev/null 2>&1 && echo "$plug" | grep -Eq '(i-have-adhd|ponytail) +Antigravity +- +- +absent'; then
+                echo "  -> plugin(s) absent(s) d'Antigravity : installation par agy"
+                bash "$OUT" --install agy 2>&1 | sed 's/^/  /'
+            fi
+            bash "$OUT" --install portable 2>&1 | grep -v '^+' | sed 's/^/  /'
+            bash "$OUT" --status 2>&1 | sed -n '/^Outils/,$p' | sed 's/^/  /'
         fi
-        echo "  Skills présents dans $SK_TARGET :"
-        for d in "$SK_TARGET"/*/; do [ -f "${d}SKILL.md" ] && echo "    - $(basename "$d")"; done
         echo "  BMAD (par projet) : bash $OUT --install bmad --project <dossier>"
     else
         echo "  $SK_REPO/install.sh introuvable : skills non installés (dépôt Mes-Skills absent ?)"

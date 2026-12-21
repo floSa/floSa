@@ -1,7 +1,8 @@
 # Consigne : mettre une machine à jour
 
-À dire à Claude Code (ou tout assistant de code) sur n'importe quelle machine (WSL, Linux, macOS,
-SSH distant, Windows) :
+À dire à Claude Code, Antigravity ou OpenCode (ou tout assistant de code) sur n'importe quelle
+machine (WSL, Linux, macOS, SSH distant, Windows) : « mets à jour mes projets » (le skill
+`mettre-a-jour-projets`, installé dans les trois), ou à défaut :
 
 > Mets-moi à jour mes projets et mes skills en suivant CONSIGNE.md du repo floSa.
 
@@ -128,8 +129,14 @@ essais), remote cassé (le corriger vers le bon nom si `git ls-remote` le confir
 sous Windows (`core.longpaths`, sparse-checkout, ne rien supprimer).
 
 ### 3. Skills et plugins
-Chaque skill de `Mes-Skills` et de `Dev-Brain` doit avoir un `SKILL.md` ; `i-have-adhd` et `ponytail`
-doivent être activés (`claude plugin list`) ; `install-outils --status` ne doit signaler aucun écart.
+Les skills et plugins doivent être les mêmes **dans chaque harnais présent** (Claude Code,
+Antigravity, OpenCode : `Mes-Skills/install.sh --presents`), quel que soit celui qui lance la mise à
+jour. L'étape 4 s'en charge : Claude Code reçoit des liens vers les dépôts, Antigravity et OpenCode
+des copies rafraîchies à chaque passage ; `i-have-adhd` et `ponytail` sont des plugins complets dans
+Claude Code, et leurs skills sont copiés vers les deux autres (sans les hooks, que seul Claude Code
+connaît). Chaque skill de `Mes-Skills` et de `Dev-Brain` doit avoir un `SKILL.md` ;
+`Mes-Skills/outils-externes/install-outils.sh --status` ne doit signaler aucun écart ni « 0/N skills
+copiés ».
 Node.js du système absent (pas celui de `/mnt/c`) : le dire, ne l'installer qu'avec mon accord. BMAD :
 seulement dans les projets que je nomme.
 

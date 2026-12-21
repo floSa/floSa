@@ -33,5 +33,6 @@ Le dossier `sauvegarde-ancien-hors-git_*` dans `_hors_git` est l'ancienne versio
 
 ## Plugins
 
-La commande `claude` n'est pas dans le PATH de Git Bash : le script signale « plugins non vérifiés ».
-Vérifier `claude plugin list` depuis PowerShell/Claude Code, ou le noter dans le rapport.
+La commande `claude` n'est pas dans le PATH de Git Bash : le script n'installe pas les plugins dans
+Claude Code (vérifier `claude plugin list` depuis PowerShell/Claude Code, ou le noter dans le rapport),
+mais il copie quand même leurs skills vers Antigravity et OpenCode depuis les plugins déjà installés.
