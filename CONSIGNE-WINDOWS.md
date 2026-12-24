@@ -16,6 +16,8 @@ bash setup/setup_arborescence.sh "$RACINE" --push
 bash setup/statut.sh "$RACINE"
 ```
 
+Le script crée aussi `ARBORESCENCE-LOCALE.txt` à la racine (projets présents sur cette machine, hors `_hors_git`), comme sur toute machine.
+
 ## Règle spécifique à cette machine : Test_music est figé
 
 `_hors_git\Test_music` (remote `floSa/Music-Pacer`) est en cours de travail ici. Il ne doit ni être
