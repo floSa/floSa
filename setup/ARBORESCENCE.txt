@@ -50,6 +50,7 @@ Projets/
 │   │   ├── Electrify-BoardGame               <- git@github.com-perso:floSa/Electrify-BoardGame.git
 │   │   ├── Foret-Mixte-BoardGame             <- git@github.com-perso:floSa/Foret-Mixte-BoardGame.git
 │   │   ├── Fugu-BoardGame                    <- git@github.com-perso:floSa/Fugu-BoardGame.git
+│   │   ├── Golf-Cards-BoardGame              <- git@github.com-perso:floSa/Golf-Cards-BoardGame.git
 │   │   ├── Harmonies-BoardGame               <- git@github.com-perso:floSa/Harmonies-BoardGame.git
 │   │   ├── Kelp-BoardGame                    <- git@github.com-perso:floSa/Kelp-BoardGame.git
 │   │   ├── Labyrinthe-BoardGame              <- git@github.com-perso:floSa/Labyrinthe-BoardGame.git
@@ -57,7 +58,6 @@ Projets/
 │   │   ├── Regicide-BoardGame                <- git@github.com-perso:floSa/Regicide-BoardGame.git
 │   │   ├── Schadenfreude-BoardGame           <- git@github.com-perso:floSa/Schadenfreude-BoardGame.git
 │   │   ├── Sea-Salt-And-Paper-BoardGame      <- git@github.com-perso:floSa/Sea-Salt-And-Paper-BoardGame.git
-│   │   ├── Skyjo-BoardGame                   <- git@github.com-perso:floSa/Skyjo-BoardGame.git
 │   │   ├── Small-Islands-BoardGame           <- git@github.com-perso:floSa/Small-Islands-BoardGame.git
 │   │   ├── Taketime-BoardGame                <- git@github.com-perso:floSa/Taketime-BoardGame.git
 │   │   ├── Timeline-BoardGame                <- git@github.com-perso:floSa/Timeline-BoardGame.git
