@@ -56,3 +56,4 @@ powershell -ExecutionPolicy Bypass -File setup\setup_arborescence.ps1 -TargetDir
 .\setup\setup_arborescence.ps1
 ```
 - **`dossiers_hors_referentiel.sh`** : lecture seule, repère les dossiers git du disque absents de `projets.json` (à intégrer au référentiel ou à ranger dans `_hors_git`, au choix de l'utilisateur).
+- **`arborescence_locale.py`** : écrit `ARBORESCENCE-LOCALE.txt` à la racine des projets : les projets git réellement présents sur la machine (hors `_hors_git`), avec leur branche. Lancé par `setup_arborescence.sh`. `ARBORESCENCE.txt` reste le référentiel (ce qui devrait exister).

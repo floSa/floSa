@@ -48,7 +48,7 @@ Si `floSa` n'est pas sur la machine : `git clone git@github.com-perso:floSa/floS
    et Windows avec Git Bash : un seul script, le `.ps1` n'est plus maintenu). Il fait : pull
    `--ff-only` en parallèle, clones manquants, renommage automatique des dossiers dont le dépôt a
    été renommé sur GitHub (détecté car l'ancien et le nouveau nom ont le même dernier commit sur GitHub), rangement dans `_hors_git`,
-   skills et plugins, `ARBORESCENCE.txt` à la racine. Il affiche déjà le rapport final compact
+   skills et plugins, `ARBORESCENCE.txt` (le référentiel) et `ARBORESCENCE-LOCALE.txt` (les projets réellement présents sur la machine, hors `_hors_git`) à la racine. Il affiche déjà le rapport final compact
    (`--verbose` pour le détail). Régler ce qu'il marque « À régler », puis le relancer.
 5. **Contrôler de nouveau**, puis présenter le rapport final. Le verdict vient du contrôle, jamais
    de mon impression : tant qu'un problème subsiste, ne pas écrire « tout est à jour ».
