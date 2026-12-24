@@ -2,17 +2,18 @@
 
 Dire à Claude Code : « Mets-moi à jour mes projets en suivant CONSIGNE.md et CONSIGNE-WINDOWS.md du repo floSa. »
 
-Racine : `C:\Users\FLORIAN\Documents\_Documents\Codes_Projes_Dev` (floSa est dans `Productivite\floSa`).
+Racine : le dossier qui contient `Productivite\floSa` (deux niveaux au-dessus de floSa), quel que soit son nom ou l'utilisateur Windows.
 Shell : Git Bash (le `.ps1` n'est plus maintenu).
 
 ## Commandes
 
 ```bash
-cd /c/Users/FLORIAN/Documents/_Documents/Codes_Projes_Dev/Productivite/floSa
+cd <chemin de floSa>            # le dossier courant si on y est déjà
 git pull --ff-only
-bash setup/statut.sh /c/Users/FLORIAN/Documents/_Documents/Codes_Projes_Dev
-bash setup/setup_arborescence.sh /c/Users/FLORIAN/Documents/_Documents/Codes_Projes_Dev --push
-bash setup/statut.sh /c/Users/FLORIAN/Documents/_Documents/Codes_Projes_Dev
+RACINE="$(cd ../.. && pwd)"
+bash setup/statut.sh "$RACINE"
+bash setup/setup_arborescence.sh "$RACINE" --push
+bash setup/statut.sh "$RACINE"
 ```
 
 ## Règle spécifique à cette machine : Test_music est figé

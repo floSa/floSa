@@ -24,9 +24,12 @@ Si `floSa` n'est pas sur la machine : `git clone git@github.com-perso:floSa/floS
 
 ## Déroulé, toujours le même
 
-1. **Racine.** Dossier courant dans `Productivite/floSa` : la racine est deux niveaux au-dessus.
-   Sinon : WSL/Linux/macOS souvent `~/mes_projets` ou `~/Projets`, Windows `Documents\Projets`.
-   Absente ou ambiguë : demander le chemin, une seule fois.
+1. **Racine.** Aucun nom de dossier ni d'utilisateur n'est supposé : la racine est le dossier qui
+   contient `Productivite/floSa`, donc **deux niveaux au-dessus de floSa** (`cd <floSa>/../..`). floSa
+   se retrouve depuis le dossier courant, la racine mémorisée (`~/.config/flosa/racine`) ou une
+   recherche de `Productivite/floSa/CONSIGNE.md` sous le dossier personnel. Introuvable : demander le
+   chemin où cloner, une seule fois (il est ensuite mémorisé). Toutes les commandes utilisent cette
+   racine calculée, jamais un chemin écrit en dur.
 2. **Contrôler d'abord, avant toute modification.** `git pull --ff-only` sur floSa, puis
    `setup/statut.sh <racine>` (bash : WSL, Linux, macOS, SSH, ou Git Bash sous Windows).
    Lancer aussi `setup/ecarts_github.sh <racine>` : il liste les dépôts du compte GitHub absents de
