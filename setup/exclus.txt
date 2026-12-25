@@ -6,4 +6,4 @@ Elivie
 Elivie-Finess
 Elivie-UC2-Automatisation-Relance
 Icones-Dossiers
-Sales-Ops-Planning-POC
+Retail-Forecasting-Demo
