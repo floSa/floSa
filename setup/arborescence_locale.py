@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Écrit <racine>/ARBORESCENCE-LOCALE.txt : les projets git réellement présents sur cette machine
-(hors _hors_git, hors dépôts imbriqués et worktrees). Lecture du disque, rien d'autre n'est modifié.
+"""Écrit <racine>/_hors_git/ARBORESCENCE-LOCALE.txt : les projets git réellement présents sur cette machine
+(hors _hors_git, hors dépôts imbriqués et worktrees). La racine ne garde que ARBORESCENCE.txt :
+l'ancien fichier généré à la racine est retiré.
 Usage : python3 arborescence_locale.py [RACINE]"""
 import os, sys, subprocess
 from pathlib import Path
@@ -50,5 +51,8 @@ def render(node, prefix, path):
 render(tree, "", Path("."))
 lines.append("")
 lines.append(f"{len(repos)} projets. Fichier généré par setup/arborescence_locale.py, ne pas éditer.")
-(root / "ARBORESCENCE-LOCALE.txt").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
-print(f"[OK] {root / 'ARBORESCENCE-LOCALE.txt'} : {len(repos)} projets")
+cible = root / "_hors_git" / "ARBORESCENCE-LOCALE.txt"
+cible.parent.mkdir(exist_ok=True)
+cible.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+(root / "ARBORESCENCE-LOCALE.txt").unlink(missing_ok=True)
+print(f"[OK] {cible} : {len(repos)} projets")

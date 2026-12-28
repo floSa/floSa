@@ -521,7 +521,7 @@ if [ "$NO_SKILLS" -eq 0 ]; then
     fi
 fi
 
-# Arborescence réelle de cette machine (projets git présents, hors _hors_git) -> <racine>/ARBORESCENCE-LOCALE.txt
+# Arborescence réelle de cette machine (projets git présents, hors _hors_git) -> <racine>/_hors_git/ARBORESCENCE-LOCALE.txt
 if [ -n "$PYTHON_BIN" ] && [ -f "$SCRIPT_DIR/arborescence_locale.py" ]; then
     "$PYTHON_BIN" "$SCRIPT_DIR/arborescence_locale.py" "$BASE_DIR" 2>&1 | sed 's/^/  /'
 fi
