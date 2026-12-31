@@ -75,14 +75,15 @@
   "Projet-IA": [
     "Agents-MCP-Orchestration",
     "Data-Analyst-Agent",
+    "extraction-documentaire",
     "LLM-Service",
     "MCP-Agent-Test-Bench",
     "RAG-Agent-Chat",
-    "RAG-Evaluation",
     "RAG-Eval-Bench",
+    "RAG-Evaluation",
     "RAG-Ingestion-Pipeline",
-    "Traceable-Agent",
-    "extraction-documentaire"
+    "Tracabilite-Agents-IA",
+    "Traceable-Agent"
   ],
   "Musique": [
     "Bibliotheque-Musicale",
@@ -105,16 +106,25 @@
   ],
   "Tutoriels": [
     "AnythingLLM-Test-Bench",
+    "Bases-Vectorielles-Test-Bench",
     "Dagster-Test-Bench",
+    "DeepEval-Test-Bench",
+    "EvalScope-Test-Bench",
     "Harness-Test-Bench",
+    "Keycloak-Test-Bench",
     "Kotaemon-Test-Bench",
+    "Langfuse-Test-Bench",
+    "llmfit-Test-Bench",
     "LMStudio-Bionic",
     "MLflow-Test-Bench",
     "Open-Notebook-Test-Bench",
     "OpenMetadata-Test-Bench",
     "OpenRouter-Handbook",
+    "OpenTofu-Test-Bench",
     "OpenWebUI-Test-Bench",
-    "RAGFlow-Test-Bench"
+    "Promptfoo-Test-Bench",
+    "RAGFlow-Test-Bench",
+    "T3-Code-Test-Bench"
   ],
   "Infra": [
     "Homelab-MiniPC"
